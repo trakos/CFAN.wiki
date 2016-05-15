@@ -1,13 +1,20 @@
 ## [[Home|Home]]
 
-### About CKAN
+### About CFAN
 - [[About]]
 - [[Code of conduct]]
 - [[FAQ]]
 
-### Using CKAN
+### Installing
+- [[Ubuntu|Installing CFAN on Ubuntu 14.04]]
+- [[Debian|Installing CFAN on Debian Jessie or Debian Stretch]]
+- [[Fedora|Installing CFAN on Fedora]]
+- [[OSX|Installing CFAN on OSX]]
+- [[Windows|Installing CFAN on Windows]]
+
+### Using CFAN
 - [[User guide]]
-- [[Adding a mod to the CKAN]]
+- [[Adding a mod to the CFAN]]
 - [[Basic Troubleshooting]]
 - [[Sharing a modlist (metapackages)]]
 
@@ -17,19 +24,6 @@
 - [[Developers' Guide]]
 - [[Issues workflow]]
 - [[Workflow]]
-- [[Metadata labeling guide]]
 - [[Logging and user interaction]]
-- [[Releasing a new CKAN client]]
-- [[Qboid]], our IRC bot
-- [[Configuring Jenkins]]
-
-### Guides
-- [[User guide]]
-- [[Installing CKAN on Ubuntu 14.04]]
-- [[Installing CKAN on Debian Jessie or Debian Stretch]]
-- [[Installing CKAN on Fedora]]
-- [[Installing CKAN on OSX]]
-- [[Installing CKAN on Windows]]
-- [[Installing CKAN on Windows XP (Unsupported)]]
-- [[Building CKAN on Linux]]
-- [[Guide to developing CKAN GUI plugins]] ([Plugin samples](https://github.com/AlexanderDzhoganov/CKAN-GUI-plugin-samples))
+- [[Building CFAN on Linux]]
+- [[Guide to developing CFAN GUI plugins]]

@@ -1,15 +1,15 @@
 # Setting up the environment (Forking).
 
-The best way to work on the CKAN project is to [fork the project](https://github.com/KSP-CKAN/CKAN/fork) and clone it from your own github account. Then you can just clone the files onto your local machine:
+The best way to work on the CFAN project is to [fork the project](https://github.com/trakos/CFAN/fork) and clone it from your own github account. Then you can just clone the files onto your local machine:
 
 ```bash
-> git clone git@github.com:github-user-name/CKAN
+> git clone git@github.com:github-user-name/CFAN
 ```
 
-It's recommended you add the main CKAN repo as a remote upstream (using HTTPS to prevent accidental pushes):
+It's recommended you add the main CFAN repo as a remote upstream (using HTTPS to prevent accidental pushes):
 
 ```bash
-> git remote add upstream https://github.com/KSP-CKAN/CKAN.git
+> git remote add upstream https://github.com/trakos/CFAN.git
 ```
 
 # Keeping up to date (Pulling)
@@ -22,7 +22,7 @@ To keep your forked sub-projects up to date is pretty straight forward from here
 > git push origin master
 ```
 
-This will pull the changes from upstream (the CKAN repositories), merge them into your master branch, and push the changes to your github fork.
+This will pull the changes from upstream (the CFAN repositories), merge them into your master branch, and push the changes to your github fork.
 
 # Working on the code (Branches).
 Try to create a branch for each feature/issue you work on. This allows for separate pull requests for each feature/issue.
@@ -41,7 +41,7 @@ Delta compression using up to 4 threads.
 Compressing objects: 100% (2/2), done.
 Writing objects: 100% (3/3), 305 bytes | 0 bytes/s, done.
 Total 3 (delta 1), reused 0 (delta 0)
-To git@github.com:github-user-name/CKAN-project.git
+To git@github.com:github-user-name/CFAN.git
    baad2a2..1dacc06  999_fix_thing -> 999_fix_thing
 ```
 
@@ -49,8 +49,8 @@ To git@github.com:github-user-name/CKAN-project.git
 
 When making a pull request, please:
 
-- Make sure the pull request title is human friendly without following any links. "CKAN no longer runs slowly on Sundays (#1337)" is better than just "Fixes #1337".
-- Make sure you link any relevant issues in the body. For issues in the CKAN repo, you can just use `#1337` syntax. For issues in other repos, it's `KSP-CKAN/CKAN-meta#1337`.
+- Make sure the pull request title is human friendly without following any links. "CFAN no longer runs slowly on Sundays (#1337)" is better than just "Fixes #1337".
+- Make sure you link any relevant issues in the body. For issues in the CFAN repo, you can just use `#1337` syntax. For issues in other repos, it's `KSP-CKAN/CKAN-meta#1337`.
 - We love you most when your pull request comes with documentation and tests. We love you most of all when your pull request is documentation and tests on existing code.
 
 When merging a pull request, make sure:
@@ -63,6 +63,6 @@ When merging a pull request, make sure:
 
 ## Linux, command-line
 
-Type `make`. You'll get a `ckan.exe` and `netkan.exe` in the top level folder.
+Type `make`. You'll get a `cfan.exe`, `cfan_headless.exe`, `cfan_updater.exe` and `cfan_netfan.exe` in the top level folder.
 
 Type `make test` to make with tests.

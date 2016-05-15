@@ -2,7 +2,7 @@
 
 ## Workflow
 
-We use the [fork and pull](https://help.github.com/articles/using-pull-requests/#fork--pull) model of contributions. Please submit pull requests to the KSP-CKAN repo, rather than committing directly. This means at least one other person gets to review your code for obvious mistakes before it goes through.
+We use the [fork and pull](https://help.github.com/articles/using-pull-requests/#fork--pull) model of contributions. Please submit pull requests to the CFAN repo, rather than committing directly. This means at least one other person gets to review your code for obvious mistakes before it goes through.
 
 ## Style
 
@@ -11,7 +11,7 @@ Follow the [Framework Design Guidelines](https://msdn.microsoft.com/en-us/librar
 - `PascalCase` type names
 - `PascalCase` method names
 - `PascalCase` public fields
-- `_underscoreCamelCase` private fields
+- `_underscoreCamelCase` or `camelCase` private fields
 - `camelCase` local variables
 
 # Coding Goals
@@ -66,9 +66,9 @@ Catching exceptions that you expect is a very good idea, but don't catch *all* e
 
 ## If you need help, ask!
 
-Don't hesitate to ask for assistance if you need it. Our IRC channel (#ckan on irc.esper.net) is a good place to start, but you can also ask in whichever issue is relevant.
+Don't hesitate to ask for assistance if you need it. Our [factorio forums topic](https://forums.factorio.com/viewtopic.php?f=137&t=23109) is a good place to start, but you can also ask in whichever issue is relevant.
 
 ## Don't worry about screwing up
 
-These are guidelines only. They're intended to help produce better software, and provider a nicer experience for everyone on the CKAN project, but you're not expected to follow them rigorously. Don't worry if you forget one, or need to bend the rules a little to get things done. We'd rather have your contributions than not have you at all!
+These are guidelines only. They're intended to help produce better software, and provider a nicer experience for everyone on the CFAN project, but you're not expected to follow them rigorously. Don't worry if you forget one, or need to bend the rules a little to get things done. We'd rather have your contributions than not have you at all!
 

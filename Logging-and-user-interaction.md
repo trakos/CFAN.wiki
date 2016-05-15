@@ -1,4 +1,4 @@
-The CKAN core is intended to be reusable across multiple clients, including consoles, native and web-based GUIs, and batch processes.
+The CFAN core is intended to be reusable across multiple clients, including consoles, native and web-based GUIs, and batch processes.
 
 * Use `User.WriteLine()` rather than `Console.WriteLine()`. You should only use `Console.WriteLine()` if you *know* there is going to be a console.
 * Use `log4net` generously:
